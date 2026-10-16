@@ -1,31 +1,53 @@
-# FoodRush
+# TastyGo 🍔
 
-A full-stack food delivery platform monorepo.
+A full-stack food delivery platform built with React, TypeScript, Node.js and Prisma.
+
+## Features
+- Restaurant browsing and search
+- Cart and checkout flow with INR currency
+- Order tracking and history
+- Responsive dashboard UI
 
 ## Tech Stack
-- **Frontend:** React, Vite, TypeScript, Tailwind CSS v4
-- **Backend:** Node.js, Express, TypeScript, Prisma ORM
-- **Database:** PostgreSQL
-- **Package Manager:** npm workspaces
+- **Frontend:** React 18, TypeScript, TailwindCSS, Vite
+- **Backend:** Node.js, Express, Prisma ORM
+- **Database:** PostgreSQL (via Docker)
 
-## Setup
+## Install
 
-1. Install dependencies:
 ```bash
 npm install
+cd apps/frontend && npm install
+cd ../backend && npm install
 ```
 
-2. Setup Backend Database:
+## Build
+
 ```bash
-cd apps/backend
-# Configure your .env file with DATABASE_URL
-npx prisma generate
-npx prisma db push
+# Build frontend
+cd apps/frontend && npm run build
+
+# Build backend
+cd apps/backend && npx tsc
 ```
 
-3. Run Development Servers:
+## Run
+
 ```bash
-# In the root directory
-npm run dev
+# Start all services
+docker-compose up -d
+
+# Or run individually
+cd apps/backend && node src/index.js
+cd apps/frontend && npm run dev
 ```
 
+## Test
+
+```bash
+cd apps/frontend && npx vitest run
+```
+
+## Contributors
+- Lakshmi Kala <builder@tastygo.local>
+- TastyGo Engineering <engineering@tastygo.local>
