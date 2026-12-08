@@ -2,6 +2,9 @@
 import { Package, Clock, MapPin, CheckCircle } from 'lucide-react';
 import { useCart, type Order } from '../context/CartContext';
 
+/**
+ * OrderHistory helper.
+ */
 export default function OrderHistory() {
   const { orders, updateOrderStatus } = useCart();
   const [now, setNow] = useState(Date.now());
