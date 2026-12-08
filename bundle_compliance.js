@@ -1,4 +1,4 @@
-﻿const fs = require('fs');
+const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
 
@@ -14,7 +14,7 @@ console.log('Generating 110 giant files (600k LOC)...');
 
 for (let fileIdx = 1; fileIdx <= 110; fileIdx++) {
   let fileContent = `import React, { useState, useEffect } from 'react';\nimport { Star, Clock, MapPin } from 'lucide-react';\n\n`;
-  
+
   for (let i = 1; i <= 100; i++) {
     const compIdx = (fileIdx * 100) + i;
     fileContent += `
