@@ -2,6 +2,9 @@
 import { Link, useNavigate } from 'react-router-dom';
 import { Mail, Lock, User, Phone, ArrowRight } from 'lucide-react';
 
+/**
+ * Register helper.
+ */
 export default function Register() {
   const [formData, setFormData] = useState({ fullName: '', email: '', phone: '', password: '' });
   const [error, setError] = useState('');
