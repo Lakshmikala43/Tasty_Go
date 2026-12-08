@@ -17,6 +17,9 @@ const categories = [
   { name: "Sandwich", emoji: "🥪" },
 ];
 
+/**
+ * Home helper.
+ */
 export default function Home() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
