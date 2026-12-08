@@ -13,7 +13,7 @@ export default function OrderHistory() {
       orders.forEach(order => {
         const orderTime = new Date(order.date).getTime();
         const elapsed = Date.now() - orderTime;
-        
+
         // Progress status automatically over time
         if (order.status === 'Preparing' && elapsed > 15000) {
           updateOrderStatus(order.id, 'Out for Delivery');
@@ -38,7 +38,7 @@ export default function OrderHistory() {
   return (
     <div className="max-w-4xl mx-auto space-y-6">
       <h1 className="text-2xl font-bold text-gray-900 mb-6">Order History & Tracking</h1>
-      
+
       {orders.map(order => (
         <div key={order.id} className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
           <div className="p-6 border-b border-gray-50 bg-gray-50/50 flex justify-between items-center">
@@ -50,7 +50,7 @@ export default function OrderHistory() {
               <p className="text-sm font-bold text-gray-900">Total: ₹{order.total.toFixed(2)}</p>
             </div>
           </div>
-          
+
           <div className="p-6">
             <div className="mb-6">
               <h3 className="font-bold text-gray-900 mb-2">Tracking Status</h3>
