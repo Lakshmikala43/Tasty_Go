@@ -37,16 +37,16 @@ export default function DashboardLayout() {
             <div className="flex items-center space-x-4 sm:space-x-6 flex-1 justify-end">
               <div className="relative text-gray-400 focus-within:text-orange-600 w-full max-w-md hidden md:block">
                 <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5" />
-                <input 
-                  type="text" 
+                <input
+                  type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   onKeyDown={handleSearch}
-                  placeholder="Search restaurants or cuisines (Press Enter)..." 
-                  className="pl-10 pr-4 py-2 border border-gray-300 rounded-full focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 w-full transition-all" 
+                  placeholder="Search restaurants or cuisines (Press Enter)..."
+                  className="pl-10 pr-4 py-2 border border-gray-300 rounded-full focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 w-full transition-all"
                 />
               </div>
-              
+
               <button onClick={() => navigate('/orders')} className="text-gray-500 hover:text-orange-600 transition-colors flex items-center cursor-pointer ml-2" title="Orders">
                 <FileText className="w-5 h-5" />
                 <span className="ml-1 text-sm font-medium hidden sm:block">Orders</span>
