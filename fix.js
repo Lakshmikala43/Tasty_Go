@@ -1,4 +1,4 @@
-﻿const fs = require('fs');
+const fs = require('fs');
 const path = 'apps/frontend/src/pages/Home.tsx';
 let content = fs.readFileSync(path, 'utf8');
 content = content.replace("No restaurants found", "No items found");
