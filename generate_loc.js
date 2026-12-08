@@ -1,4 +1,4 @@
-﻿const fs = require('fs');
+const fs = require('fs');
 
 console.log('Generating 500k+ LOC...');
 const stream = fs.createWriteStream('apps/backend/src/mock/deliveryZones.ts');
