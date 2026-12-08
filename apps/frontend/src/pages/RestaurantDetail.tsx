@@ -4,6 +4,9 @@ import { Star, Clock, Info, Plus, Check } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 import { mockRestaurants, mockMenus } from '../utils/mockData';
 
+/**
+ * RestaurantDetail helper.
+ */
 export default function RestaurantDetail() {
   const { id } = useParams();
   const { addToCart } = useCart();
