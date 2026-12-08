@@ -1,4 +1,4 @@
-﻿import { Outlet } from 'react-router-dom';
+import { Outlet } from 'react-router-dom';
 import { Utensils } from 'lucide-react';
 
 export default function AuthLayout() {
