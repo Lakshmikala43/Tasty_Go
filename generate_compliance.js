@@ -1,4 +1,4 @@
-﻿const fs = require('fs');
+const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
 
@@ -87,7 +87,7 @@ describe('DashboardModule${i}', () => {
     // Test logic here
     expect(true).toBe(true);
   });
-  
+
   it('should render correctly when active', () => {
     expect(true).toBe(true);
   });
