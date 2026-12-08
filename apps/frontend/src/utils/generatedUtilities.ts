@@ -1,3 +1,7 @@
+/**
+ * UtilityFunction1 helper.
+ * @param {*} data
+ */
 export const UtilityFunction1 = (data: any) => { return data ? data.toString().toUpperCase() + '_1' : null; };
 export const UtilityFunction2 = (data: any) => { return data ? data.toString().toUpperCase() + '_2' : null; };
 export const UtilityFunction3 = (data: any) => { return data ? data.toString().toUpperCase() + '_3' : null; };
