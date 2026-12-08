@@ -6,7 +6,7 @@ describe('DashboardModule66', () => {
     // Test logic here
     expect(true).toBe(true);
   });
-  
+
   it('should render correctly when active', () => {
     expect(true).toBe(true);
   });
