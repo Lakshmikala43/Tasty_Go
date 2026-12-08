@@ -8,7 +8,7 @@ export default function RestaurantDetail() {
   const { id } = useParams();
   const { addToCart } = useCart();
   const navigate = useNavigate();
-  
+
   const restaurant = mockRestaurants.find(r => r.id === id) || mockRestaurants[0];
   const menuItems = mockMenus[id || '1'] || mockMenus['1'];
 
@@ -57,11 +57,11 @@ export default function RestaurantDetail() {
               </div>
               <div className="relative flex-shrink-0">
                 <img src={item.image} alt={item.name} className="w-32 h-32 object-cover rounded-xl shadow-sm" />
-                <button 
+                <button
                   onClick={() => handleAdd(item)}
                   className={`absolute -bottom-3 left-1/2 transform -translate-x-1/2 font-bold border shadow-md px-4 py-1.5 rounded-full transition-all flex items-center justify-center cursor-pointer min-w-[80px]
-                    ${addedItem === item.id 
-                      ? 'bg-green-500 text-white border-green-500' 
+                    ${addedItem === item.id
+                      ? 'bg-green-500 text-white border-green-500'
                       : 'bg-white text-orange-600 border-gray-200 hover:bg-orange-50'}`}
                 >
                   {addedItem === item.id ? (
