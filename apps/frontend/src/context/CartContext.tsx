@@ -24,7 +24,7 @@ interface CartContextType {
   updateQuantity: (id: string, qty: number) => void;
   clearCart: () => void;
   total: number;
-  
+
   orders: Order[];
   addOrder: (order: Order) => void;
   updateOrderStatus: (orderId: string, status: Order['status']) => void;
@@ -47,7 +47,7 @@ export const CartProvider = ({ children }: { children: ReactNode }) => {
   };
 
   const removeFromCart = (id: string) => setItems(prev => prev.filter(i => i.id !== id));
-  
+
   const updateQuantity = (id: string, quantity: number) => {
     if (quantity <= 0) return removeFromCart(id);
     setItems(prev => prev.map(i => i.id === id ? { ...i, quantity } : i));
@@ -56,7 +56,7 @@ export const CartProvider = ({ children }: { children: ReactNode }) => {
   const clearCart = () => setItems([]);
 
   const addOrder = (order: Order) => setOrders(prev => [order, ...prev]);
-  
+
   const updateOrderStatus = (orderId: string, status: Order['status']) => {
     setOrders(prev => prev.map(o => o.id === orderId ? { ...o, status } : o));
   };
