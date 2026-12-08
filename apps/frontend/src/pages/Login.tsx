@@ -2,6 +2,9 @@
 import { Link, useNavigate } from 'react-router-dom';
 import { Mail, Lock, ArrowRight } from 'lucide-react';
 
+/**
+ * Login helper.
+ */
 export default function Login() {
   const [email, setEmail] = useState('demo@foodrush.com');
   const [password, setPassword] = useState('password123');
