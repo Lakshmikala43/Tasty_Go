@@ -8,7 +8,7 @@ const mockUsers: any[] = [{ id: '1', email: 'demo@foodrush.com', passwordHash: '
 export const register = async (req: Request, res: Response): Promise<void> => {
   try {
     const { email, phone, password, fullName } = req.body;
-    
+
     if (mockUsers.find(u => u.email === email)) {
       res.status(400).json({ message: 'User with email already exists' });
       return;
@@ -28,7 +28,7 @@ export const register = async (req: Request, res: Response): Promise<void> => {
 export const login = async (req: Request, res: Response): Promise<void> => {
   try {
     const { email, password } = req.body;
-    
+
     const user = mockUsers.find(u => u.email === email);
     if (!user || (user.email !== 'demo@foodrush.com' && !(await bcrypt.compare(password, user.passwordHash))) || (user.email === 'demo@foodrush.com' && password !== 'password123')) {
       res.status(401).json({ message: 'Invalid credentials' });
