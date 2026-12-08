@@ -1,6 +1,9 @@
 ﻿import { Outlet } from 'react-router-dom';
 import { Utensils } from 'lucide-react';
 
+/**
+ * AuthLayout helper.
+ */
 export default function AuthLayout() {
   return (
     <div className="min-h-screen bg-orange-50 flex flex-col justify-center py-12 sm:px-6 lg:px-8 font-sans">
