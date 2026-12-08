@@ -3,6 +3,9 @@ import { Outlet, useNavigate } from 'react-router-dom';
 import { Utensils, Search, ShoppingBag, User, LogOut, FileText } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 
+/**
+ * DashboardLayout helper.
+ */
 export default function DashboardLayout() {
   const navigate = useNavigate();
   const { items } = useCart();
