@@ -3,6 +3,9 @@ import { useNavigate } from 'react-router-dom';
 import { Trash2, Minus, Plus, CreditCard, Wallet, Banknote, ArrowRight } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 
+/**
+ * CartPage helper.
+ */
 export default function CartPage() {
   const { items, updateQuantity, removeFromCart, total, clearCart, addOrder } = useCart();
   const navigate = useNavigate();
