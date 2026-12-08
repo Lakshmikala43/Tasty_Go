@@ -6,7 +6,7 @@ import { useCart } from '../context/CartContext';
 export default function CartPage() {
   const { items, updateQuantity, removeFromCart, total, clearCart, addOrder } = useCart();
   const navigate = useNavigate();
-  
+
   const [couponCode, setCouponCode] = useState('');
   const [discount, setDiscount] = useState(0);
   const [useWallet, setUseWallet] = useState(false);
@@ -40,7 +40,7 @@ export default function CartPage() {
         status: 'Preparing',
         date: new Date().toISOString()
       });
-      
+
       alert(`Order placed successfully via ${paymentMethod}!\nTotal: ₹${grandTotal.toFixed(2)}`);
       clearCart();
       navigate('/orders');
@@ -95,9 +95,9 @@ export default function CartPage() {
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
           <h2 className="text-lg font-bold text-gray-900 mb-4">Apply Coupon</h2>
           <div className="flex space-x-4">
-            <input 
-              type="text" 
-              placeholder="Enter coupon code (Try RUSH50)" 
+            <input
+              type="text"
+              placeholder="Enter coupon code (Try RUSH50)"
               value={couponCode}
               onChange={(e) => setCouponCode(e.target.value)}
               className="flex-1 border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 uppercase"
@@ -133,7 +133,7 @@ export default function CartPage() {
       <div className="space-y-6">
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 sticky top-24">
           <h2 className="text-xl font-bold text-gray-900 mb-6">Order Summary</h2>
-          
+
           <div className="space-y-3 text-sm text-gray-600 mb-6 border-b border-gray-100 pb-6">
             <div className="flex justify-between">
               <span>Subtotal</span>
@@ -171,7 +171,7 @@ export default function CartPage() {
             <span className="text-2xl font-extrabold text-orange-600">₹{grandTotal.toFixed(2)}</span>
           </div>
 
-          <button 
+          <button
             onClick={handlePlaceOrder}
             disabled={isPlacingOrder}
             className="w-full bg-orange-600 text-white font-bold py-4 rounded-xl hover:bg-orange-700 transition-colors flex items-center justify-center disabled:opacity-50 cursor-pointer"
