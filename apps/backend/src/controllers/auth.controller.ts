@@ -5,6 +5,11 @@ import { generateToken } from '../utils/jwt';
 // In-memory store to bypass Prisma/Docker issues on this machine
 const mockUsers: any[] = [{ id: '1', email: 'demo@foodrush.com', passwordHash: '$2a$10const mockUsers: any[] = [];v7lE1i2K.7VzZ7b6xVz.OQe9/v1e5e6xVzZ7b6xVz.OQe9/v1e5', fullName: 'Demo User', role: 'CUSTOMER' }];
 
+/**
+ * register helper.
+ * @param {*} req
+ * @param {*} res
+ */
 export const register = async (req: Request, res: Response): Promise<void> => {
   try {
     const { email, phone, password, fullName } = req.body;
