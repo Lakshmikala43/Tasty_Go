@@ -22,8 +22,8 @@ export default function Home() {
   const [searchParams] = useSearchParams();
   const query = searchParams.get('search')?.toLowerCase() || '';
 
-  const filteredRestaurants = mockRestaurants.filter(r => 
-    r.name.toLowerCase().includes(query) || 
+  const filteredRestaurants = mockRestaurants.filter(r =>
+    r.name.toLowerCase().includes(query) ||
     r.cuisine.toLowerCase().includes(query)
   );
 
@@ -51,9 +51,9 @@ export default function Home() {
           <h2 className="text-2xl font-bold text-gray-900 mb-6">Explore Categories</h2>
           <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-4">
             {categories.map((c, i) => (
-              <div 
-                key={i} 
-                className="bg-white border border-gray-100 rounded-2xl p-4 flex flex-col items-center justify-center shadow-sm hover:shadow-md hover:border-orange-200 transition-all cursor-pointer" 
+              <div
+                key={i}
+                className="bg-white border border-gray-100 rounded-2xl p-4 flex flex-col items-center justify-center shadow-sm hover:shadow-md hover:border-orange-200 transition-all cursor-pointer"
                 onClick={() => navigate(`/home?search=${c.name.toLowerCase()}`)}
               >
                 <span className="text-4xl mb-2">{c.emoji}</span>
@@ -72,7 +72,7 @@ export default function Home() {
           </h2>
           {!query && <button className="text-orange-600 font-medium hover:text-orange-700 cursor-pointer">See all</button>}
         </div>
-        
+
         {filteredRestaurants.length === 0 ? (
           <div className="flex flex-col items-center justify-center py-12 text-gray-500">
              <Frown className="w-16 h-16 mb-4 text-gray-300" />
